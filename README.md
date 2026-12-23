@@ -12,6 +12,14 @@
 </div>
 
 ---
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="assets/bonsai-dark.svg" />
+    <img src="assets/bonsai-light.svg" width="400"
+         alt="Bonsai GitHub Maulana" />
+  </picture>
+</p>
 
 <p><b>🔭 COSMIC TELEMETRY</b><br /><sub>ecosystem &amp; repository star map</sub></p>
 
