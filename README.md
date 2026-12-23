@@ -59,6 +59,9 @@
 </details>
 
 ---
+<p align="center">
+  <img src="http://ssh.awsnap.dev/globe/globe.avif" width="300" alt="a live-rendered globe, lit for New Zealand's current time of day — rendered on my own server, re-rendered hourly"/>
+</p>
 
 <p align="center">
   <i>"I WILL FAIL LIKE MAX VERSTAPPEN 2025"</i>
