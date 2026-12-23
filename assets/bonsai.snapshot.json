@@ -1,0 +1,201 @@
+{
+  "schema": 3,
+  "login": "maulanaORmaulama",
+  "account_id": 232570245,
+  "range": {
+    "from": "2025-01-01",
+    "to": "2026-12-22"
+  },
+  "observed_on": "2026-12-22",
+  "collected_with": "gitbonsai 0.7.0",
+  "language_colors": {
+    "C++": "#f34b7d",
+    "CSS": "#663399",
+    "HTML": "#e34c26",
+    "Java": "#b07219",
+    "JavaScript": "#f1e05a"
+  },
+  "days": [
+    {
+      "date": "2025-09-16",
+      "total": 1,
+      "by_language": {}
+    },
+    {
+      "date": "2025-09-19",
+      "total": 1,
+      "by_language": {
+        "CSS": 1
+      }
+    },
+    {
+      "date": "2025-09-20",
+      "total": 1,
+      "by_language": {
+        "JavaScript": 1
+      }
+    },
+    {
+      "date": "2026-06-09",
+      "total": 2,
+      "by_language": {
+        "C++": 2
+      }
+    },
+    {
+      "date": "2026-06-12",
+      "total": 1,
+      "by_language": {
+        "C++": 1
+      }
+    },
+    {
+      "date": "2026-06-13",
+      "total": 8,
+      "by_language": {
+        "C++": 8
+      }
+    },
+    {
+      "date": "2026-06-14",
+      "total": 1,
+      "by_language": {
+        "C++": 1
+      }
+    },
+    {
+      "date": "2026-06-15",
+      "total": 4,
+      "by_language": {
+        "C++": 4
+      }
+    },
+    {
+      "date": "2026-06-16",
+      "total": 4,
+      "by_language": {
+        "C++": 4
+      }
+    },
+    {
+      "date": "2026-06-17",
+      "total": 1,
+      "by_language": {
+        "C++": 1
+      }
+    },
+    {
+      "date": "2026-06-18",
+      "total": 1,
+      "by_language": {
+        "C++": 1
+      }
+    },
+    {
+      "date": "2026-06-19",
+      "total": 2,
+      "by_language": {
+        "C++": 2
+      }
+    },
+    {
+      "date": "2026-06-21",
+      "total": 6,
+      "by_language": {
+        "C++": 6
+      }
+    },
+    {
+      "date": "2026-06-22",
+      "total": 11,
+      "by_language": {
+        "C++": 11
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "total": 6,
+      "by_language": {
+        "C++": 6
+      }
+    },
+    {
+      "date": "2026-09-28",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2026-09-29",
+      "total": 2,
+      "by_language": {
+        "Java": 2
+      }
+    },
+    {
+      "date": "2026-09-30",
+      "total": 2,
+      "by_language": {
+        "Java": 2
+      }
+    },
+    {
+      "date": "2026-10-07",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2026-10-08",
+      "total": 11,
+      "by_language": {
+        "Java": 11
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "total": 6,
+      "by_language": {
+        "Java": 6
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "total": 1,
+      "by_language": {
+        "Java": 1
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "total": 8,
+      "by_language": {
+        "Java": 8
+      }
+    }
+  ],
+  "truncated_windows": []
+}
